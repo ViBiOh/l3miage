@@ -1,4 +1,3 @@
----
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
@@ -26,11 +25,11 @@ spec:
     nameOverride: l3miage
     image:
       name: rg.fr-par.scw.cloud/vibioh/l3miage
-      tag: '202612030851' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
+      tag: '202612141827' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
     labels:
       tags.datadoghq.com/env: 'production'
       tags.datadoghq.com/service: 'l3miage'
-      tags.datadoghq.com/version: '202612030851' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
+      tags.datadoghq.com/version: '202612141827' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
     env:
       - name: GOMEMLIMIT
         valueFrom:
