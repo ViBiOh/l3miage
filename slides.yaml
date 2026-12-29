@@ -1,0 +1,29 @@
+from: markdown+smart-citations+rebase_relative_paths
+to: revealjs
+standalone: true
+embed-resources: true
+slide-level: 2
+syntax-highlighting: www/pandoc/highlight.theme
+output-file: www/index.html
+input-files:
+  - www/doc/01_introduction.md
+  - www/doc/02_git.md
+  - www/doc/03_markdown.md
+  - www/doc/04_principles.md
+  - www/doc/05_tools.md
+  - www/doc/06_tests.md
+  - www/doc/07_patterns.md
+include-in-header:
+  - www/pandoc/head.html
+css:
+  - www/css/style.css
+metadata:
+  lang: fr
+  pagetitle: Cours de Génie Logiciel
+  author-meta: Vincent Boutour
+  description-meta: Cours de Génie Logiciel en L3 Miage par apprentissage à Paris Descartes par Vincent Boutour
+variables:
+  revealjs-url: node_modules/reveal.js
+  theme: night
+  hash: true
+  history: true

@@ -4,13 +4,10 @@
   "description": "Course for Genie Lociel in Paris Descartes",
   "main": "index.js",
   "scripts": {
-    "reveal:css": "cat ./node_modules/reveal.js/dist/reveal.css | cleancss -O2 -o www/vendor/reveal.css && cat ./node_modules/reveal.js/dist/theme/night.css | perl -pe 's|\\@import.*?;||g' | cleancss -O2 -o www/vendor/night.css",
-    "reveal:js": "cp ./node_modules/reveal.js/dist/reveal.js www/vendor/reveal.js",
-    "reveal": "mkdir -p www/vendor && npm run reveal:css && npm run reveal:js",
-    "build": "script/slides && script/ci",
+    "build": "pandoc --defaults slides.yaml",
     "prestart": "go install github.com/ViBiOh/viws/cmd/viws-light@latest",
-    "start": "ALGOLIA_APP=H35CS6IJ9J ALGOLIA_KEY=${ALGOLIA_KEY} ALGOLIA_INDEX=l3miage viws-light -directory ./www/ -csp \"default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' cdn.jsdelivr.net/algoliasearch/3/; style-src 'self' 'unsafe-inline'; connect-src 'self' *.algolia.net *.algolianet.com; frame-src www.youtube.com; child-src www.youtube.com\" -env ALGOLIA_APP,ALGOLIA_KEY,ALGOLIA_INDEX",
-    "start-airgap": "\"${HOME}/code/viws/bin/viws-light\" -directory ./www/ -csp \"default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' cdn.jsdelivr.net/algoliasearch/3/; style-src 'self' 'unsafe-inline'; connect-src 'self' *.algolia.net *.algolianet.com; frame-src www.youtube.com; child-src www.youtube.com\""
+    "start": "viws-light -directory ./www/ -csp \"default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; frame-src www.youtube.com; child-src www.youtube.com\"",
+    "start-airgap": "\"${HOME}/code/viws/bin/viws-light\" -directory ./www/ -csp \"default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; frame-src www.youtube.com; child-src www.youtube.com\""
   },
   "repository": {
     "type": "git",
@@ -29,9 +26,5 @@
   "homepage": "https://github.com/ViBiOh/l3miage#readme",
   "dependencies": {
     "reveal.js": "6.0.2"
-  },
-  "devDependencies": {
-    "clean-css-cli": "5.6.3",
-    "uglify-es": "3.3.9"
   }
 }

@@ -10,9 +10,10 @@
 
 ### Install
 
+Requires [pandoc](https://pandoc.org/installing.html) 3.15 or later.
+
 ```bash
 npm install
-npm run reveal
 ```
 
 ### Run

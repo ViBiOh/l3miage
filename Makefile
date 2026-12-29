@@ -40,7 +40,6 @@ init:
 ## build: Build the application.
 .PHONY: build
 build:
-	npm run reveal
 	npm run build
 
 ## run: Locally run the application, e.g. node index.js, python -m myapp, go run myapp etc ...
@@ -52,8 +51,3 @@ run:
 .PHONY: run-airgap
 run-airgap:
 	npm run start-airgap
-
-## config: Create local configuration
-.PHONY: config
-config:
-	@cp .env.example .env

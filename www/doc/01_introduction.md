@@ -43,7 +43,7 @@ Qu'est-ce que le génie ?
 
 > « Pas d'intérêt, pas d'action »
 
-> [locus standi](https://fr.wikipedia.org/wiki/Intérêt_à_agir)
+> [locus standi](https://fr.wikipedia.org/wiki/Int%C3%A9r%C3%AAt_%C3%A0_agir)
 
 ##
 
@@ -115,7 +115,7 @@ Pour produire de la technologie, utiliser de la technologie.
 
 ##
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0SM6t4F4CdY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe data-external="1" width="560" height="315" src="https://www.youtube.com/embed/0SM6t4F4CdY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 ##
 > « Vous voulez aller vite ? Alors prenez votre temps ! »
 
