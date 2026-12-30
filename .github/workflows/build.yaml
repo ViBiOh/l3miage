@@ -22,7 +22,7 @@ on:
       - main
 
 env:
-  SCRIPTS_NO_INTERACTIVE: 'true'
+  SCRIPTS_NO_INTERACTIVE: "true"
 
 defaults:
   run:
@@ -38,11 +38,11 @@ jobs:
       - name: Setup NodeJS
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: "22"
       - name: Install
         uses: pandoc/actions/setup@v1
         with:
-          version: '3.15'
+          version: "3.15"
       - name: Build
         run: |
           npm ci
