@@ -2,13 +2,12 @@ apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
   name: l3miage
-  namespace: default
 spec:
   interval: 120m
   chart:
     spec:
       chart: app
-      version: '0.3.0'
+      version: "0.3.0"
       sourceRef:
         kind: HelmRepository
         name: vibioh
@@ -25,11 +24,11 @@ spec:
     nameOverride: l3miage
     image:
       name: rg.fr-par.scw.cloud/vibioh/l3miage
-      tag: '202612291856' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
+      tag: "202612291856" # {"$imagepolicy": "default:flux-l3miage-web:tag"}
     labels:
-      tags.datadoghq.com/env: 'production'
-      tags.datadoghq.com/service: 'l3miage'
-      tags.datadoghq.com/version: '202612291856' # {"$imagepolicy": "default:flux-l3miage-web:tag"}
+      tags.datadoghq.com/env: "production"
+      tags.datadoghq.com/service: "l3miage"
+      tags.datadoghq.com/version: "202612291856" # {"$imagepolicy": "default:flux-l3miage-web:tag"}
     env:
       - name: GOMEMLIMIT
         valueFrom:
@@ -45,8 +44,8 @@ spec:
             fieldPath: metadata.labels['tags.datadoghq.com/service']
     config:
       OTEL_RESOURCE_ATTRIBUTES: env=production,git.repository_url=github.com/ViBiOh/l3miage
-      VIWS_GZIP: 'false'
-      VIWS_LOGGER_JSON: 'true'
+      VIWS_GZIP: "false"
+      VIWS_LOGGER_JSON: "true"
       VIWS_TELEMETRY_URL: otel-collector.observability:4317
     secretName: l3miage
     autoscaling:
